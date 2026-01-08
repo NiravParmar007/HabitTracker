@@ -64,7 +64,7 @@ fun HabitTrackerTheme(
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = androidx.compose.material3.Typography(),
+        typography = Typography,
         content = content
     )
 }
