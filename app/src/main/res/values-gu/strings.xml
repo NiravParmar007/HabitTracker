@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ટેવ ટ્રેકર</string>
+    <string name="cd_statistics">આંકડા</string>
+    <string name="cd_grid_view">ગ્રીડ દૃશ્ય</string>
+    <string name="cd_add_habit">ટેવ ઉમેરો</string>
+    <string name="import_csv">CSV આયાત કરો</string>
+    <string name="goal_overview">ધ્યેય ઝાંખી</string>
+    <string name="daily_progress">દૈનિક પ્રગતિ</string>
+    <string name="completed_format">%2$d માંથી %1$d પૂર્ણ</string>
+    <string name="streak_format">🔥 %1$d દિવસની સ્ટ્રીક</string>
+    <string name="title_statistics">આંકડા</string>
+    <string name="cd_back">પાછા</string>
+    <string name="overview_daily_progress">દૈનિક પ્રગતિ ઝાંખી</string>
+    <string name="label_completed">પૂર્ણ</string>
+    <string name="label_goal">ધ્યેય</string>
+    <string name="label_left">બાકી</string>
+    <string name="title_daily_graph">દૈનિક આલેખ</string>
+    <string name="no_data_available">હજી કોઈ ડેટા ઉપલબ્ધ નથી.</string>
+    <string name="title_weekly_breakdown">સાપ્તાહિક વિરામ</string>
+    <string name="last_7_days">છેલ્લા 7 દિવસ</string>
+    <string name="title_monthly_grid">માસિક ગ્રીડ</string>
+    <string name="habits_header">ટેવો</string>
+    <string name="title_new_habit">નવી ટેવ</string>
+    <string name="label_habit_name">ટેવનું નામ</string>
+    <string name="hint_habit_name">ટેવનું નામ લખો</string>
+    <string name="btn_save">સાચવો</string>
+    <string name="btn_cancel">રદ કરો</string>
+    <string name="label_category">શ્રેણી</string>
+    <string name="cat_health">આરોગ્ય</string>
+    <string name="cat_work">કામ</string>
+    <string name="cat_learning">શીખવું</string>
+    <string name="cat_other">અન્ય</string>
+</resources>
